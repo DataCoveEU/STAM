@@ -6,6 +6,10 @@
 version: 2
 updates:
   - package-ecosystem: "npm" # See documentation for possible values
+    groups:
+      dependencies:
+        patterns:
+          - "*"
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
